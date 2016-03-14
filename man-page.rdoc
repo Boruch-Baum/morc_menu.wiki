@@ -24,7 +24,7 @@ OPTIONS
 
        When  run with no parameters, morc_menu displays a dynamically-created,
        navigable, and selectable menu of installed GUI applications. Depending
-       upon the chose front-end the menu may also be searchable.
+       upon the chosen front-end the menu may also be searchable.
 
 
        conf=  Over-ride the default order of reading configuration files. This
@@ -91,12 +91,13 @@ REQUIREMENTS
 
    Front-end
        morc_menu requires some form of presenter program to  which  it  passes
-       its  menus. It was originally designed to work with expressed an inter‐
-       est in morc_menu because of its minimalism, flexibility, and  full-fea‐
-       tures, we recommend using 'dmenu' as the front-end - it is the lightest
-       presenter, is highly  customizable,  and  when  presenting  a  menu  it
-       responds  to  your keyboard input by updating the menu to the subset of
-       matching keystrokes.
+       its  menus.  It  was originally  designed to work with 'dmenu',  but it
+       also functions with 'rofi',  'zenity',  'yada', and probably others. If
+       you've expressed  an interest  in morc_menu  because of its minimalism,
+       flexibility,  and  full-features,  we recommend  using  'dmenu' as  the
+       front-end - it is the lightest presenter, is highly  customizable,  and
+       when  presenting a menu it responds to  your keyboard input by updating
+       the menu to the subset of matching keystrokes.
 
 
    Positioning menu at mouse pointer
@@ -280,8 +281,9 @@ BUGS
 
    Reporting bugs
        It's strongly preferred to report bugs to the project's URL,  currently
-       ---@github.org.  If that's not possible, the developer may be contacted
-       directly by e-mail, prefixing the subject line "[MORC_MENU]".
+       https://github.com/Boruch-Baum/morc_menu.  If  that's not possible, the
+       developer  may be contacted  directly by e-mail,  prefixing the subject
+       line "[MORC_MENU]".
 
 
    Items don't appear or don't execute
