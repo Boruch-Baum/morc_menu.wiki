@@ -6,10 +6,10 @@ NAME
                      window manager
 
 SYNOPSIS
-       morcenu  [ conf= [ path/to/file" | none ] ]
-                txt | xml [ in_file ]
-                [ build [ usr | loc | xml [in_file] ] [out_file] ]
-                [ show [ categories | desired | files ] ]
+       morc_menu [ conf= [ path/to/file" | none ] ]
+                 txt | xml [ in_file ]
+                 [ build [ usr | loc | xml [in_file] ] [out_file] ]
+                 [ show [ categories | desired | files ] ]
 
 
 DESCRIPTION
