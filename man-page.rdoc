@@ -310,7 +310,8 @@ BUGS
        it  needs  to  be run from a particular folder or with particular addi‐
        tional parameters, you can either manually make those  changes  in  the
        .desktop  file,  manually  modify a static menu, or make two changes to
-       the morc_menu configuration file: Add the element to  array  executable
+       the morc_menu  configuration  file:  Add  the element to  array  'addi-
+       tional_entries',  and add the  undesirable  version of  the  executable
        to array 'unwanted_execs'.
 
 
